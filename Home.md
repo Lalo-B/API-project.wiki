@@ -5,21 +5,27 @@ Welcome to the API-project wiki!
 I was having trouble checking if the request body was empty due to an empty object being truthy so I came up with calling the object.keys method to create an array of the keys of the object and checked the length of the array to see if it was empty.
 
 2) Is there any code logic or syntax that you're proud of? Is there any code that works, but you think could use improvement? Explain why.
+
 I could improve the front end style as well as the efficiency when calling from the backend using more lazy loading
 
 3) Is there any section of code that you think is particularly clean/maintainable?
+
 At the moment nothing comes to mind. I would definitely like to review my code in the future to refactor what i can.
 
 4) Was there anything you did to make the code DRYer?
+
 i used a function which created one spot using the faker api and looped it 20 times to get 20 spots of seed data. 
 
 5) What did you struggle with most during the project (time management, querying, etc.)? What lessons will you carry with you to your next project to reduce that struggle?
+
 one of the things i struggled with was organizing myself sooner so that i have a clear path to follow for every day. It wasn't until the end of this project that i gave myself that clear path and it helped me run down a list of what i needed to complete. this is where my most productive days were.
  
 6) What did you learn about yourself as a solo programmer?
+
 if i begin to feel lost I find it harder to focus and become less motivated. I tried shifting focus whenever this occurred.
 
 7) Were there any tools that you used improve your workflow?
+
 One of the biggest tools I used to focus were actually noise canceling headphones and some quite music. It kept me from getting distracted and helped my mind to stay on topic.
 
 8) Is there something you would have done differently if you were to do it over again?
